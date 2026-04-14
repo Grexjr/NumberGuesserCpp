@@ -1,0 +1,12 @@
+# Git ignore file
+
+# Compiled object files
+*.o
+
+# Executables and build
+/build/
+app
+
+# IDE files, if any
+*.geany
+.vscode/
